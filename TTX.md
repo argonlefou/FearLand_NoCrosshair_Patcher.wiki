@@ -43,18 +43,32 @@ You can set  TRIGGER, OFFSCREEN and GUN BUTTON but they will no longer work with
   </tr>  
 <tr>
      <td><b>Action</b></td>
-    <td align="center"><i>Trigger</i></td>
-    <td align="center"><i>Gun Button</i></td>
-    <td align="center"><i>Reload</i></td>
+    <td align="center">Trigger</td>
+    <td align="center">Gun Button</td>
+    <td align="center">Reload</td>
   </tr>  
 </table>
 
-CONTROLS
-ROM
-LEFT CLICK
-MIDDLE CLICK
-RIGHT CLICK
-eapd
-Trigger
-Gun Button
-Reload
+## Gundam : Spirit of Zeon
+All information regarding the correct installation of the game will be found here : 
+http://www.emuline.org/topic/818-gundam-zion-taito-typex-released/
+
+1. Install the game and make sure it's working correctly.  
+If you want to play with the Dual Screen modified exe, you need to use the Game Loader All RH launcher.
+
+2. If you want to play like the arcade game (you're hiding when the gun is pointed out of the screen), jump to step 3.  
+Overwise, if you want to use a pedal system to hide (like Time Crisis series), run the GUI window of DemulShooter and activate the pedal mode in the Gundam tab. You can choose a keyboard key for the pedal.  If you're using an arcade panel or a joystick, you can simulate later the selected pedal key with AutoHotkey
+
+3. Run DemulShooter for this game, according to the version you're playing (Single Screen / Dual Screen):  
+`DemulShooter.exe -target=ttx -rom=gsoz`  
+    or  
+`DemulShooter.exe -target=ttx -rom=gsoz2p`  
+
+4. Play the game, no need for calibration
+
+### Misc. Notes:
+
+* If you run the original exe you'll see that I remapped mouse buttons controls. This is on purpose :  
+right-click was originally used to switch to bazooka but on most configuration, right-click on Aimtrak is set to
+off-screen trigger, making the change of weapon impossible...
+* I couldn't make the "axe hit" work (simultaneous buttons push in Arcade) with DemulShooter
