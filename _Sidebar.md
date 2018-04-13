@@ -12,3 +12,7 @@
   * [Haunted Museum 2](./TTX#haunted-museum-2)
   * [Music Gun Gun ! 2](./TTX#music-gun-gun-2)
   * [Silent Hill: The Arcade](./TTX#silent-hill--the-arcade)
+* [Global VR](./TTX)
+  * [Aliens: Extermination (protected release)](./TTX#elevator-action-death-parade)
+  * [Aliens: Extermination (dehasped release)](./TTX#gundam--spirit-of-zeon)
+  * [Fright Fear Land](./TTX#haunted-museum)
