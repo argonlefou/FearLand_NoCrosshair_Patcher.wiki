@@ -147,7 +147,7 @@ With the -hardffl option, you'll play by default with the rifle pistol and press
 
 <table>
   <tr>
-    <td colspan="4" align="center"><b>Haunted Museum Controls</b>
+    <td colspan="4" align="center"><b>Haunted Museum 2 Controls</b>
   </tr>  
   <tr>
     <td><b>Mouse Buttons</b></td>
