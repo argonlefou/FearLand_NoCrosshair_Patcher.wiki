@@ -249,34 +249,42 @@ P1 LEft = G        P2 Left = J
 4. Run DemulShooter for this game:  
 `DemulShooter.exe -target=windows -rom=hod3pc`
 
+### Controls :
+
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>House Of The Dead II Controls</b>
+  </tr>  
+  <tr>
+    <td><b>Mouse Buttons</b></td>
+    <td align="center"><b>Left</b></td>
+    <td align="center"><b>Middle</b></td>
+    <td align="center"><b>Right</b></td>
+  </tr>  
+<tr>
+     <td><b>Action</b></td>
+    <td align="center">Trigger</td>
+    <td align="center">Path Select*</td>
+    <td align="center">Reload</td>
+  </tr>  
+</table>
+_* Used to send "left" or "right" keyboard keys to choose  path in levels.  _
+  _Alternate between "left" and "right" at each button press. Can be replaced by keyboard or any other input._
+
 ### Misc. Notes:
 
 * To run directly the game and  bypass the launcher screen, you have to set a register value before running the main `hod3pc.exe`. It can be done with an Autohotkey script for example : 
 
     ----- AHK script -----
-> RegWrite, REG_DWORD, HKEY_LOCAL_MACHINE, SOFTWARE\Wow6432Node\SEGA\hod3\Settings, Played, 1
+> RegWrite, REG_DWORD, HKEY_LOCAL_MACHINE, SOFTWARE\Wow6432Node\SEGA\hod3\Settings, Played, 1  
 > Run, C:\Program Files (x86)\SEGA\THE HOUSE OF THE DEAD3_EU\exe\hod3pc.exe
     ----------------------
 
-I made a No-Crosshair patch, it is available here : http://forum.arcadecontrols.com/index.php?topic=149714.0
-Just overwrite the SPR.AFS original file which is located on the "fs" folder inside game install folder (for me it's C:\Program Files (x86)\SEGA\THE HOUSE OF THE DEAD3_EU\fs\SPR.AFS)
+* I made a No-Crosshair patch, it is available here : http://forum.arcadecontrols.com/index.php?topic=149714.0  
+Just overwrite the `SPR.AFS` original file which is located on the "fs" folder inside game install folder (for me it's `C:\Program Files (x86)\SEGA\THE HOUSE OF THE DEAD3_EU\fs\SPR.AFS`)
 
-By default, the game automatically reload your gun when you shoot your last bullet.
-To make it behave like a real arcade game, use the -noautoreload option : once your clip is empty, you'll have to use the reload button.
+* By default, the game automatically reload your gun when you shoot your last bullet.  
+To make it behave like a real arcade game, use the `-noautoreload` option : once your clip is empty, you'll have to use the reload button.
 
-DemulShooter adds one hardcoded key to insert Coins : Keyboard Key [5]
-Please make sure you don’t choose this key for anything else in the game’s keyboard configuration... 
-
-
-CONTROLS
-ROM
-LEFT CLICK
-MIDDLE CLICK
-RIGHT CLICK
-hod3pc
-Trigger
-Path Select*
-Reload
-
-* Used to send "left" or "right" keyboard keys to choose  path in levels.
-  Alternate between "left" and "right" at each button press. Can be replaced by keyboard or any other input.
+* DemulShooter adds one hardcoded key to insert Coins : Keyboard Key [5]  
+Please make sure you don’t choose this key for anything else in the game’s keyboard configuration..
