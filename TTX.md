@@ -196,3 +196,50 @@ If the game is asking for calibration on 1st start, just press ENTER button to s
     <td align="center">Out of screen shot</td>
   </tr>  
 </table>
+
+## Silent Hill : The Arcade
+Please use this link to download and install it : 
+http://assemblergames.com/l/threads/pc-silent-hill-the-arcade-playable-on-windows-tutorial.50161/
+
+There are 2 .exe available too : `KSHA.exe` and `KSHA_no_cursor.exe`, but only `KSHA_no_cursor.exe` is compatible with DemulShooter.
+
+1. Donwload and install (might be the hardest part !)
+
+2. You'll find in the game folder a config.bat script to set game keys, but not for Player2. So use DemulShoter GUI to set both players controls (see Section III).
+
+3.  Run DemulShooter for this game:  
+`DemulShooter.exe -target=ttx -rom=sha`
+
+4. Then you'll have 2 ways to run the game : 
+   a. Run `KSHA_no_cursor.exe` and that's all
+   b. Use the loader `Game Loader All RH.exe` to run the game with enhanced graphics but in that case you will have to  
+ uncheck "enable hotkeys" : it uses right click to pause the game so each time you'll reload manually it will stop the game.
+
+5. Just play the game WITHOUT doing any calibration, aim is completely off in **SERVICE** menu but will work as expected in game.
+
+### Misc. Notes:
+
+*. Left-click will send Trigger keys to the game, right-click will reload  
+* Aim is totally off in the **SERVICE** menu for gun calibration, don't use it !  
+* Some versions of `Game Loader All RH.exe` are not executing the good Silent Hill exe  
+* `Game Loader All RH.exe` adds his  own crosshair cursor, to make it disappear and play as in Arcade, just create a totally transparent cursor and overwrite the `CrossHair.cur` file in the sv subdirectory
+
+### Controls:
+
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Silent Hill: The Arcade Controls</b>
+  </tr>  
+  <tr>
+    <td><b>Mouse Buttons</b></td>
+    <td align="center">Left</td>
+    <td align="center">Middle</td>
+    <td align="center">Right</td>
+  </tr>  
+<tr>
+     <td><b>Action</b></td>
+    <td align="center">Trigger</td>
+    <td align="center">/</td>
+    <td align="center">Reload</td>
+  </tr>  
+</table>
