@@ -88,3 +88,4 @@ Operation G.H.O.S.T original keys control are :
     <td align="center">TriggerR</td>
     <td align="center">/</td>
   </tr>  
+</table>
