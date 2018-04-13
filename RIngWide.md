@@ -1,0 +1,50 @@
+This guide is written for TeknoParrot 1.20  
+Other version will work too but executable names, option windows and procedure to run game may be different. See [here](http://www.emuline.org/topic/819-sega-ringedgeringwide-etc-wip-teknoparrot-05-publique/) for Loader and dumps.
+
+1. Get TeknoParrot loader, run TeknoParrotUi.exe
+
+2. You can uncheck “Use Mouse for gun games” and let joysticks with nothing under Emulator Settings  
+For each game you can set Keyboard keys for Start/Service/Test (though not everything will work natively…) or let them empty and use DemulShooter’s harcoded keys by adding `-parrotloader` option  
+
+3. Run DemulShooter for this system, for example:  
+`DemulShooter.exe -target=ringwide -rom=lgi`
+
+4. Run the game **TEST MODE** via `TeknoParrotUi.exe`, or directly with a command line.  
+
+5. For LGI, you will have to run calibration : make sure **MIN X** and **MIN Y** are set to **00h** and **MAX X** and **MAX Y** to **FFh**  
+For SDR, just follow the calibration procedure and shoot a the target  
+For SGG, just don’t use “windowed” mode (there is no **TEST** menu available)  
+Save settings and exit when you’re done  
+
+6. Re-run DemulShooter
+
+7. Run the game via `TeknoParrotUi.exe`, or directly with a command line.
+
+Enjoy !
+
+## Misc. Notes
+
+* Loader version should not be important as I'm hooking directly to the game's executable, not the loader.
+
+* Some keyboard keys you can set in `TeknoParrotUi.exe` won’t work (mainly P2 Start, and some others)  
+While this issue remains, you can run DemulShooter like this :  
+`DemulShooter.exe -target=ringwide -rom=lgi -parrotloader`
+
+This will block ALL inputs from ParrotLoader, and you will have access to these buttons on the keyboard (hardcoded on DemulShooter):  
+[1]        ->        P1 Start
+[2]    ->         P2 Start
+[8]        ->         Service
+[9]       ->         Test
+
+* Operation G.H.O.S.T is running without Teknoparrot. Just open the `gs2.ini` file and change the following lines to :  
+`EnableJvs=0`  
+`EnableAMLib=0`  
+`EnableLedBoard=0`  
+`EnableInputDevices=1`  
+You can then run the game (`gs2.exe`) as a standalone or with GameLoaderAllRH to get it fullscreen
+
+Operation G.H.O.S.T original keys control are :
+CTRL+F1     =     Coin
+ENTER         =    Start P1
+NumPad [+]     =     Start P2
+    Y         =     Service
