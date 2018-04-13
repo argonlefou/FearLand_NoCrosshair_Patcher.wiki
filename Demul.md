@@ -11,11 +11,12 @@ You don't have to change anything about your controls in PadDemul pluggin settin
      
 **!! Beware : closing Demul with ALT + F4 or killing the process will prevent it to save calibration data to NVRAM !!**
 
-Misc. Notes:
+## Misc. Notes
 * Atomiswave railshooter games are not supported by Demul untill 0.7a
 * Atomiswave railshooter games calibration is basic and causes offset between cursor position/shoot position in 16/9 format
 * When you update Demul to a new version, don’t forget to either run guns calibration again or to copy your older `nvram` folder
 
+## Controls
 <table>
   <tr>
     <td colspan="4" align="center"><b>Demul Controls</b>
