@@ -56,7 +56,7 @@ Operation G.H.O.S.T original keys control are :
 ## Controls
 <table>
   <tr>
-    <td colspan="4" align="center"><b>Demul Controls</b>
+    <td colspan="4" align="center"><b>RingWide Controls</b>
   </tr>  
   <tr>
     <td align="center"><b>ROM</b></td>
