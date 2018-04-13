@@ -2,4 +2,4 @@
 * [Description](./Description)
 * [Installation](./Installation)
 * [Configuration](./Configuration)
-* [Execution](./Execution)
+* [Usage](./Usage)
