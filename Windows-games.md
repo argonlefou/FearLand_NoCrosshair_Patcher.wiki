@@ -1,6 +1,6 @@
 ## Art Is Dead
 
-### Usage
+### Usage :
 
 #### To play Solo mode without crosshair:    
 1. Run DemulShooter as needed:  
@@ -18,12 +18,12 @@
 2. Run the game, select 2P mode and set both player to "LightGun".  
 LightGun separation is effective only "in-stage", both player can control the cursors in menu screens with or without DemulShooter enabled.
 
-### Misc. Notes
+### Misc. Notes :
 
 * You will **NEED** a keyboard as the game asks for player names before you can start a game.  
 * Don't bother with LightGun Calibration "Options" menu, it won't work as the game is waiting for old ActLabs CRT guns.
 
-### Controls:
+### Controls :
 
 <table>
   <tr>
