@@ -52,3 +52,39 @@ Operation G.H.O.S.T original keys control are :
 |ENTER          | Start P1  |
 |NumPad [+]     | Start P2  |
 |Y              | Service   |
+
+## Controls
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Demul Controls</b>
+  </tr>  
+  <tr>
+    <td align="center"><b>ROM</b></td>
+    <td align="center"><b>LEFT CLIK</b></td>
+    <td align="center"><b>MIDDLE CLICK</b></td>
+    <td align="center"><b>RIGHT CLICK</b></td>
+  </tr>  
+  <tr>
+    <td>sgg</td>
+    <td align="center">Trigger</td>
+    <td align="center">/</td>
+    <td align="center">Reload</td>
+  </tr>  
+  <tr>
+    <td>lgi</td>
+    <td align="center">Trigger</td>
+    <td align="center">TriggerR</td>
+    <td align="center">TriggerR</td>
+  </tr>
+  <tr>
+    <td>og</td>
+    <td align="center">Trigger</td>
+    <td align="center">Change Weapon</td>
+    <td align="center">Action & Reload</td>    
+  </tr>  
+  <tr>
+    <td>sdr</td>
+    <td align="center">Trigger</td>
+    <td align="center">TriggerR</td>
+    <td align="center">/</td>
+  </tr>  
