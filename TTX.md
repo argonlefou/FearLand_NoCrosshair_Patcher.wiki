@@ -37,9 +37,9 @@ You can set  TRIGGER, OFFSCREEN and GUN BUTTON but they will no longer work with
   </tr>  
   <tr>
     <td><b>Mouse Buttons</b></td>
-    <td align="center">Left</td>
-    <td align="center">Middle</td>
-    <td align="center">Right</td>
+    <td align="center"><b>Left</b></td>
+    <td align="center"><b>Middle</b></td>
+    <td align="center"><b>Right</b></td>
   </tr>  
 <tr>
      <td><b>Action</b></td>
@@ -116,11 +116,11 @@ off-screen trigger, making the change of weapon impossible...
   <tr>
     <td colspan="4" align="center"><b>Haunted Museum Controls</b>
   </tr>  
-  <tr>
+ <tr>
     <td><b>Mouse Buttons</b></td>
-    <td align="center">Left</td>
-    <td align="center">Middle</td>
-    <td align="center">Right</td>
+    <td align="center"><b>Left</b></td>
+    <td align="center"><b>Middle</b></td>
+    <td align="center"><b>Right</b></td>
   </tr>  
 <tr>
      <td><b>Action</b></td>
@@ -151,9 +151,9 @@ With the -hardffl option, you'll play by default with the rifle pistol and press
   </tr>  
   <tr>
     <td><b>Mouse Buttons</b></td>
-    <td align="center">Left</td>
-    <td align="center">Middle</td>
-    <td align="center">Right</td>
+    <td align="center"><b>Left</b></td>
+    <td align="center"><b>Middle</b></td>
+    <td align="center"><b>Right</b></td>
   </tr>  
 <tr>
      <td><b>Action</b></td>
@@ -185,9 +185,9 @@ If the game is asking for calibration on 1st start, just press ENTER button to s
   </tr>  
   <tr>
     <td><b>Mouse Buttons</b></td>
-    <td align="center">Left</td>
-    <td align="center">Middle</td>
-    <td align="center">Right</td>
+    <td align="center"><b>Left</b></td>
+    <td align="center"><b>Middle</b></td>
+    <td align="center"><b>Right</b></td>
   </tr>  
 <tr>
      <td><b>Action</b></td>
