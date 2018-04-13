@@ -114,7 +114,7 @@ Note : this will block all mouse inputs to Demul GUI (menus, etc...)
 `-noautoreload` --> Disable ingame auto-reload when last bullet is fired in hod3pc  
 `-nocrosshair` --> Hide in-game crosshair (for the game “Reload” only)  
 `-ddinumber` --> Dolphin's DirectInput number for P2 device (optional, default = 2)  
-`-parrotloader` --> Temporary option to enable full hack of parrotloader for frontend integration (see RingWide wiki section)  
+`-parrotloader` --> Temporary option to enable full hack of parrotloader for frontend integration (see [RingWide wiki page](../Home))  
 `-v` --> Verbose ON (debug information written to a text file)  
 
 #### Exemple :  
