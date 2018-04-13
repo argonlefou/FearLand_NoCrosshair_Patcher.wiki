@@ -17,3 +17,4 @@
   * [Aliens: Extermination (dehasped release)](./Global-VR#aliens--extermination-dehasped-release)
   * [Fright Fear Land](./Global-VR#fright-fear-land)
 * [RingWide](./RingWide)
+* [Dolphin](./Dolphin)
