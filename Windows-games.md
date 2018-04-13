@@ -148,6 +148,8 @@ You have to be aiming at the border BEFORE pressing the button. You can still sh
 * You can enlarge or shrink the valid border-screen-zone in which you have to aim to cover in the GUI  
 This is the “Cover Mode Sensibility” : the more you put it to the right, the larger the zone will be
 
+<br/><br/>
+
 ## Reload
 This game is working well with a mouse but is natively not working with Aimtraks.  
 Even if there is a multiplayer mode, it is a turn-per-turn based mode so only 1 lightgun/device is needed.  
@@ -188,10 +190,10 @@ DemulShooter support for this game is just to make it playable solo/multi with A
 ### Usage :
 
 1. Install the game, and run the config application (`Config.exe`) and set both players controls to Keyboard. Keys seem to be hardcoded :  
-P1 Start = ENTER    
+P1 Start = ENTER  
 P1 Trigger = R.SHIFT  
 P1 Reload = R.CTRL  
-P2 Start = TAB 
+P2 Start = TAB  
 P2 Trigger = L.SHIFT  
 P2 Reload = L.CTRL
 
@@ -220,4 +222,61 @@ P2 Reload = L.CTRL
   </tr>  
 </table>
 
+### Misc. Notes :
+* DemulShooter adds one hardcoded key to insert Coins : Keyboard Key [5]
+
 <br/><br/>
+
+## House of The Dead III
+Controls for Aimtrak are :  
+* Left click     =     Shoot
+* Right click     =     Reload
+* Middle click     =     Left / Right (for when the game is asking you to choose a path)
+
+### Usage :
+1. Install the game
+
+2. Launch the config window (`hod3launch.exe`) and set both players controls to keyboard.  
+Keys can be changed as needed without any trouble, as I read chosen values directly into Windows Registry to send needed key codes.  
+In case the registry cannot be read, DemulShooter will use a default configuration so if you're in trouble please set HOD3 keys to (for an AZERTY keyboard) :  
+P1 Trigger = X        P2 Trigger = N
+P1 Reload = Z        P2 Reload = B
+P1 Right = D        P2 Right = L
+P1 LEft = G        P2 Left = J
+
+3. Run the game
+
+4. Run DemulShooter for this game:  
+`DemulShooter.exe -target=windows -rom=hod3pc`
+
+### Misc. Notes:
+
+* To run directly the game and  bypass the launcher screen, you have to set a register value before running the main `hod3pc.exe`. It can be done with an Autohotkey script for example : 
+
+    ----- AHK script -----
+> RegWrite, REG_DWORD, HKEY_LOCAL_MACHINE, SOFTWARE\Wow6432Node\SEGA\hod3\Settings, Played, 1
+> Run, C:\Program Files (x86)\SEGA\THE HOUSE OF THE DEAD3_EU\exe\hod3pc.exe
+    ----------------------
+
+I made a No-Crosshair patch, it is available here : http://forum.arcadecontrols.com/index.php?topic=149714.0
+Just overwrite the SPR.AFS original file which is located on the "fs" folder inside game install folder (for me it's C:\Program Files (x86)\SEGA\THE HOUSE OF THE DEAD3_EU\fs\SPR.AFS)
+
+By default, the game automatically reload your gun when you shoot your last bullet.
+To make it behave like a real arcade game, use the -noautoreload option : once your clip is empty, you'll have to use the reload button.
+
+DemulShooter adds one hardcoded key to insert Coins : Keyboard Key [5]
+Please make sure you don’t choose this key for anything else in the game’s keyboard configuration... 
+
+
+CONTROLS
+ROM
+LEFT CLICK
+MIDDLE CLICK
+RIGHT CLICK
+hod3pc
+Trigger
+Path Select*
+Reload
+
+* Used to send "left" or "right" keyboard keys to choose  path in levels.
+  Alternate between "left" and "right" at each button press. Can be replaced by keyboard or any other input.
