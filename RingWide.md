@@ -29,7 +29,7 @@ Enjoy !
 * Some keyboard keys you can set in `TeknoParrotUi.exe` won’t work (mainly P2 Start, and some others)  
 While this issue remains, you can run DemulShooter like this :  
 `DemulShooter.exe -target=ringwide -rom=lgi -parrotloader`  
-This will block ALL inputs from ParrotLoader, and you will have access to these buttons on the keyboard (hardcoded on DemulShooter):  
+This will block **ALL** inputs from ParrotLoader, and you will have access to these buttons on the keyboard (hardcoded on DemulShooter):  
 
 |Keyboard Key(s)|Action     |
 |---------------|-----------| 
