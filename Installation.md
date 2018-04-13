@@ -3,7 +3,7 @@ Just unzip it in whatever directory you want.
 
 There are 2 ways to run the software :
 
-* By double-clicking the executable or running DemulShooter.exe without any parameters, this will display the configuration GUI. See the "Configuration" wiki page for details. Just save and close once done.    
+* By double-clicking the executable or running DemulShooter.exe without any parameters, this will display the configuration GUI. See the [Configuration wiki page](./Configuration) for details. Just save and close once done.    
 
 
 * By running the DemulShooter.exe with appropriate parameters to run it in the background according to the game you want to play. The program has to run in background with the game to work.
