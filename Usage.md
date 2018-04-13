@@ -1,7 +1,7 @@
 ## Warning !
 DemulShooter must be run as an Administrator (or you can disable UAC in Windows)
 
-## Command line guide
+## Command line usage
 DemulShooter is a command line based executable :  
 `DemulShooter.exe -target=[target] -rom=[rom] [options]`
 
