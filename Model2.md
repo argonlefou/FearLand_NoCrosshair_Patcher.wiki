@@ -26,3 +26,52 @@ to:
 ### Misc. Notes:
 
 * Everygame is based on LeftCLick = Fire, RightClick = Reload. Except for Behind Enemy Lines for which secondary click is a grenade : I made it launch by a MiddleClick, so that it can be used aiming at a target on-screen (as right-click usually is firing out of screen borders)
+
+## Controls
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Model Controls</b>
+  </tr>  
+  <tr>
+    <td align="center"><b>ROM</b></td>
+    <td align="center"><b>LEFT CLIK</b></td>
+    <td align="center"><b>MIDDLE CLICK</b></td>
+    <td align="center"><b>RIGHT CLICK</b></td>
+  </tr>  
+  <tr>
+    <td>bel</td>
+    <td align="center">Trigger</td>
+    <td align="center">Grenade</td>
+    <td align="center">Reload</td>
+  </tr>  
+  <tr>
+    <td>gunblade</td>
+    <td align="center">Trigger</td>
+    <td align="center">/</td>
+    <td align="center">Reload</td>
+  </tr>
+  <tr>
+    <td>hotd</td>
+    <td align="center">Trigger</td>
+    <td align="center">/</td>
+    <td align="center">Reload</td>
+  </tr>  
+  <tr>
+    <td>rchase2</td>
+    <td align="center">Trigger</td>
+    <td align="center">/</td>
+    <td align="center">Reload</td>
+  </tr>  
+  <tr>
+    <td>vcop</td>
+    <td align="center">Trigger</td>
+    <td align="center">/</td>
+    <td align="center">Reload</td>
+  </tr>  
+  <tr>
+    <td>vcop2</td>
+    <td align="center">Trigger</td>
+    <td align="center">/</td>
+    <td align="center">Reload</td>
+  </tr>  
+</table>
