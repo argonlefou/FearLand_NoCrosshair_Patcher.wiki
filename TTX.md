@@ -48,6 +48,7 @@ You can set  TRIGGER, OFFSCREEN and GUN BUTTON but they will no longer work with
     <td align="center">Reload</td>
   </tr>  
 </table>
+<br/><br/>
 
 ## Gundam : Spirit of Zeon
 All information regarding the correct installation of the game will be found here : 
@@ -102,6 +103,7 @@ off-screen trigger, making the change of weapon impossible...
     <td align="center">Launch Mine</td>
   </tr>  
 </table>
+<br/><br/>
 
 ## Haunted Museum
 
@@ -129,6 +131,7 @@ off-screen trigger, making the change of weapon impossible...
     <td align="center">/</td>
   </tr>  
 </table>
+<br/><br/>
 
 ## Haunted Museum 2
 There are 2 available dumps of this game, one was a Taito game and the other (Fright Fear Land) was a Global VR game.  
@@ -162,6 +165,7 @@ With the -hardffl option, you'll play by default with the rifle pistol and press
     <td align="center">/</td>
   </tr>  
 </table>
+<br/><br/>
 
 ## Music Gun Gun! 2
 1. Get the game, run the JConfigMG2.exe  
@@ -196,6 +200,7 @@ If the game is asking for calibration on 1st start, just press ENTER button to s
     <td align="center">Out of screen shot</td>
   </tr>  
 </table>
+<br/><br/>
 
 ## Silent Hill : The Arcade
 Please use this link to download and install it : 
