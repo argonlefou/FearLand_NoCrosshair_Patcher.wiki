@@ -29,12 +29,11 @@ Enjoy !
 * Some keyboard keys you can set in `TeknoParrotUi.exe` won’t work (mainly P2 Start, and some others)  
 While this issue remains, you can run DemulShooter like this :  
 `DemulShooter.exe -target=ringwide -rom=lgi -parrotloader`
-
 This will block ALL inputs from ParrotLoader, and you will have access to these buttons on the keyboard (hardcoded on DemulShooter):  
-[1]        ->        P1 Start
-[2]    ->         P2 Start
-[8]        ->         Service
-[9]       ->         Test
+[1] -> P1 Start  
+[2] -> P2 Start  
+[8] -> Service  
+[9] -> Test  
 
 * Operation G.H.O.S.T is running without Teknoparrot. Just open the `gs2.ini` file and change the following lines to :  
 `EnableJvs=0`  
