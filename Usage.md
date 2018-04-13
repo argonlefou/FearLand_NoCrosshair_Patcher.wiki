@@ -106,7 +106,7 @@ DemulShooter is a command line based executable :
 | `reload`        | Reload                                          |
 
     
-#### Supported [options] :
+### Supported [options] :
 
 `-noresize` --> Fix demul bug (exiting fullscreen when shooting upper left corner).  
 Note : this will block all mouse inputs to Demul GUI (menus, etc...)  
@@ -117,11 +117,11 @@ Note : this will block all mouse inputs to Demul GUI (menus, etc...)
 `-parrotloader` --> Temporary option to enable full hack of parrotloader for frontend integration (see [RingWide wiki page](./RingWide))  
 `-v` --> Verbose ON (debug information written to a text file)  
 
-#### Exemple :  
+### Exemple :  
 `DemulShooter.exe -target=demul07a -rom=confmiss -noresize -widescreen -v`
 
 Once executed, a notification icon will be shown in the systray.  
 DemulShooter will shut itself down as soon as the target process is closed.
 
-#### Display Help :  
+### Display Help :  
 `DemulShooter.exe -h`
