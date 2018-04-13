@@ -28,7 +28,7 @@ Enjoy !
 
 * Some keyboard keys you can set in `TeknoParrotUi.exe` won’t work (mainly P2 Start, and some others)  
 While this issue remains, you can run DemulShooter like this :  
-`DemulShooter.exe -target=ringwide -rom=lgi -parrotloader`
+`DemulShooter.exe -target=ringwide -rom=lgi -parrotloader`  
 This will block ALL inputs from ParrotLoader, and you will have access to these buttons on the keyboard (hardcoded on DemulShooter):  
 [1] -> P1 Start  
 [2] -> P2 Start  
@@ -40,10 +40,9 @@ This will block ALL inputs from ParrotLoader, and you will have access to these 
 `EnableAMLib=0`  
 `EnableLedBoard=0`  
 `EnableInputDevices=1`  
-You can then run the game (`gs2.exe`) as a standalone or with GameLoaderAllRH to get it fullscreen
-
+You can then run the game (`gs2.exe`) as a standalone or with GameLoaderAllRH to get it fullscreen.  
 Operation G.H.O.S.T original keys control are :
-CTRL+F1     =     Coin
-ENTER         =    Start P1
-NumPad [+]     =     Start P2
-    Y         =     Service
+CTRL+F1    -> Coin
+ENTER      -> Start P1
+NumPad [+] -> Start P2
+Y          -> Service
