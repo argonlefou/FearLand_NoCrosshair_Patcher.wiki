@@ -17,7 +17,7 @@ What I can confirm though, is that the dongle emulation won’t work with 64bits
 4. Run DemulShooter like this:  
 `DemulShooter.exe -target=globalvr -rom=alienshasp`
 
-5. Run abhrelease.exe to start the game
+5. Run `abhrelease.exe` to start the game
 
 According to the VirtualBox image you got, you may have some pre-made scripts on the desktop to run the game directly
 
@@ -48,14 +48,18 @@ According to the VirtualBox image you got, you may have some pre-made scripts on
 <br/><br/>
 
 ## Aliens : Extermination (dehasped release)
-This release (aliens dehasped.exe) can be run directly without the need of a VM (even on x64 Windows version)
+This release (`aliens dehasped.exe`) can be run directly without the need of a VM (even on x64 Windows version)
 
 1. Copy the game to the C:\ root folder
 
 2. Run DemulShooter like this:  
 `DemulShooter.exe -target=globalvr -rom=aliens`
 
-3. Run aliens dehasped.exe to start the game
+3. Run `aliens dehasped.exe` to start the game
+
+### Misc.Notes:
+
+* The exe name is important, it **HAS TO BE** `aliens dehasped.exe` for DemulShooter to be able to find the process and hook it.
 
 ### Controls:
 
