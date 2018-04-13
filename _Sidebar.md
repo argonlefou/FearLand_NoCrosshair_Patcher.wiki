@@ -7,7 +7,7 @@
 * [Model2](./Model2)
 * [Taito Type X](./TTX)
   * [Elevator Action: Death Parade](./TTX#elevator-action-death-parade)
-  * [Gundam: Spirit Of Zeon](./TTX#elevator-action-death-parade)
+  * [Gundam: Spirit Of Zeon](./TTX#gundam--spirit-of-zeon)
   * [Haunted Museum](./TTX#elevator-action-death-parade)
   * [Haunted Museum 2](./TTX#elevator-action-death-parade)
   * [Music Gun Gun ! 2](./TTX#elevator-action-death-parade)
