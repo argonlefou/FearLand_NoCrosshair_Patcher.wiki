@@ -79,17 +79,26 @@ off-screen trigger, making the change of weapon impossible...
     <td colspan="7" align="center">Gundam: S.O.Z Controls</td>
   </tr>
   <tr>
-    <td>ROM</td>
+    <td></td>
     <td colspan="3" align="center">OUT OF SCREEN</td>
     <td colspan="3" align="center">ON SCREEN</td>
   </tr>
   <tr>
-    <td>gsoz / gsoz2p</td>
-    <td align="center">LEFT CLICK</td>
-    <td align="center">MIDDLE CLICK</td>
-    <td align="center">RIGHT CLICK</td>
-    <td align="center">LEFT CLICK</td>
-    <td align="center">MIDDLE CLICK</td>
-    <td align="center">RIGHT CLICK</td>
+    <td><b>Mouse Button</b></td>
+    <td align="center">LEFT</td>
+    <td align="center">MIDDLE</td>
+    <td align="center">RIGHT</td>
+    <td align="center">LEFT</td>
+    <td align="center">MIDDLE</td>
+    <td align="center">RIGHT</td>
+  </tr> 
+  <tr>
+    <td><b>Action</b></td>
+    <td align="center">Trigger</td>
+    <td align="center">Bazooka</td>
+    <td align="center">/</td>
+    <td align="center">Launch Mine</td>
+    <td align="center">Take Mine</td>
+    <td align="center">Launch Mine</td>
   </tr>  
 </table>
