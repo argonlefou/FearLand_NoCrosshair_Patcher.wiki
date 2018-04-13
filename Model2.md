@@ -23,7 +23,7 @@ to:
 
 7. The first time you run a game, go to SERVICE/TEST menu and perform guns calibration.
 
-### Misc. Notes:
+## Misc. Notes
 
 * Everygame is based on LeftCLick = Fire, RightClick = Reload. Except for Behind Enemy Lines for which secondary click is a grenade : I made it launch by a MiddleClick, so that it can be used aiming at a target on-screen (as right-click usually is firing out of screen borders)
 * If guns are not recognized and/or stay in a corner of the screen without moving, try to edit model2's `EMULATOR.INI` file to change `RawDevP1` and `RawDevP1` parameters to some random numbers not beeing 0 or 1
