@@ -29,7 +29,25 @@ This is my preference but it’s optionnal...
 * You can map keyboard keys in Jconfig then use AHK to bind your devices/buttons afterward, or if it’s beeing recognized by Jconfig as a gamepad, you can directly bind your gamepad’s button.  
 You can set  TRIGGER, OFFSCREEN and GUN BUTTON but they will no longer work with DemulShooter.
 
+### Controls
 
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Elevator Action: Death Parade Controls</b>
+  </tr>  
+  <tr>
+    <td><b>Mouse Buttons</b></td>
+    <td align="center">Left</td>
+    <td align="center">Middle</td>
+    <td align="center">Right</td>
+  </tr>  
+<tr>
+     <td><b>Action</b></td>
+    <td align="center"><i>Trigger</i></td>
+    <td align="center"><i>Gun Button</i></td>
+    <td align="center"><i>Reload</i></td>
+  </tr>  
+</table>
 
 CONTROLS
 ROM
