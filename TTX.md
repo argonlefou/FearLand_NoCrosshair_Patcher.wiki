@@ -72,3 +72,24 @@ Overwise, if you want to use a pedal system to hide (like Time Crisis series), r
 right-click was originally used to switch to bazooka but on most configuration, right-click on Aimtrak is set to
 off-screen trigger, making the change of weapon impossible...
 * I couldn't make the "axe hit" work (simultaneous buttons push in Arcade) with DemulShooter
+
+### Controls
+<table>
+  <tr>
+    <td colspan="7" align="center">Gundam: S.O.Z Controls</td>
+  </tr>
+  <tr>
+    <td>ROM</td>
+    <td colspan="3" align="center">OUT OF SCREEN</td>
+    <td colspan="3" align="center">ON SCREEN</td>
+  </tr>
+  <tr>
+    <td>gsoz / gsoz2p</td>
+    <td align="center">LEFT CLICK</td>
+    <td align="center">MIDDLE CLICK</td>
+    <td align="center">RIGHT CLICK</td>
+    <td align="center">LEFT CLICK</td>
+    <td align="center">MIDDLE CLICK</td>
+    <td align="center">RIGHT CLICK</td>
+  </tr>  
+</table>
