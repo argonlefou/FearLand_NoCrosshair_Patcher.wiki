@@ -102,3 +102,30 @@ off-screen trigger, making the change of weapon impossible...
     <td align="center">Launch Mine</td>
   </tr>  
 </table>
+
+## Haunted Museum
+
+1. Run DemulShooter for this game:  
+`DemulShooter.exe -target=ttx -rom=hmuseum`
+
+2. Just run game.exe and play, no need for calibration.
+
+### Controls:
+
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Haunted Museum Controls</b>
+  </tr>  
+  <tr>
+    <td><b>Mouse Buttons</b></td>
+    <td align="center">Left</td>
+    <td align="center">Middle</td>
+    <td align="center">Right</td>
+  </tr>  
+<tr>
+     <td><b>Action</b></td>
+    <td align="center">Trigger</td>
+    <td align="center">/</td>
+    <td align="center">/</td>
+  </tr>  
+</table>
