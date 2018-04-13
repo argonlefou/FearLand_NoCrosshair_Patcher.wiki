@@ -3,3 +3,7 @@
 * [Installation](./Installation)
 * [Configuration](./Configuration)
 * [Usage](./Usage)
+* [Demul](./Demul)
+* [Model2](./Model2)
+* [Taito Type X](./TTX)
+ *[Elevator Action: Death Parade](./TTX#EAPD)
