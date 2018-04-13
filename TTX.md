@@ -162,3 +162,37 @@ With the -hardffl option, you'll play by default with the rifle pistol and press
     <td align="center">/</td>
   </tr>  
 </table>
+
+## Music Gun Gun! 2
+1. Get the game, run the JConfigMG2.exe  
+You can uncheck mouse support, and if you want you can set Start, Service, Enter etc...keys to keyboard or Aimtrak Joy buttons directly
+
+2. Run DemulShooter for this game:  
+`DemulShooter.exe -target=ttx -rom=mgungun2`
+
+3. Just run `game.exe` and play, no need for calibration.  
+If the game is asking for calibration on 1st start, just press ENTER button to skip
+
+### Misc. Notes:
+
+* Code and cheats : http://groovecoaster.wikia.com/wiki/Music_GunGun_2
+
+### Controls:
+
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Music Gun Gun! 2 Controls</b>
+  </tr>  
+  <tr>
+    <td><b>Mouse Buttons</b></td>
+    <td align="center">Left</td>
+    <td align="center">Middle</td>
+    <td align="center">Right</td>
+  </tr>  
+<tr>
+     <td><b>Action</b></td>
+    <td align="center">Trigger</td>
+    <td align="center">/</td>
+    <td align="center">Out of screen shot</td>
+  </tr>  
+</table>
