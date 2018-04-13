@@ -29,7 +29,7 @@ This is my preference but it’s optionnal...
 * You can map keyboard keys in Jconfig then use AHK to bind your devices/buttons afterward, or if it’s beeing recognized by Jconfig as a gamepad, you can directly bind your gamepad’s button.  
 You can set  TRIGGER, OFFSCREEN and GUN BUTTON but they will no longer work with DemulShooter.
 
-### Controls
+### Controls:
 
 <table>
   <tr>
@@ -73,7 +73,7 @@ right-click was originally used to switch to bazooka but on most configuration, 
 off-screen trigger, making the change of weapon impossible...
 * I couldn't make the "axe hit" work (simultaneous buttons push in Arcade) with DemulShooter
 
-### Controls
+### Controls:
 <table>
   <tr>
     <td colspan="7" align="center"><b>Gundam: S.O.Z Controls</b></td>
