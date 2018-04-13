@@ -147,3 +147,77 @@ You have to be aiming at the border BEFORE pressing the button. You can still sh
 * Local coop mode is available (up to 4 players), but only 2 players will work with DemulShooter.  
 * You can enlarge or shrink the valid border-screen-zone in which you have to aim to cover in the GUI  
 This is the “Cover Mode Sensibility” : the more you put it to the right, the larger the zone will be
+
+## Reload
+This game is working well with a mouse but is natively not working with Aimtraks.  
+Even if there is a multiplayer mode, it is a turn-per-turn based mode so only 1 lightgun/device is needed.  
+DemulShooter support for this game is just to make it playable solo/multi with Aimtraks or Xinput devices  
+
+### Usage :
+1. Install the game and run it
+
+2. Go to the settings menu and set the game’s resolution so that it fits to your full screen’s resolution.  
+(Not needed if you play on Windowed mode)
+
+3. Run DemulShooter for this game :  
+`DemulShooter.exe -target=windows -rom=reload`
+
+### Controls :
+
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Reload Controls</b>
+  </tr>  
+  <tr>
+    <td><b>Mouse Buttons</b></td>
+    <td align="center"><b>Left</b></td>
+    <td align="center"><b>Middle</b></td>
+    <td align="center"><b>Right</b></td>
+  </tr>  
+<tr>
+     <td><b>Action</b></td>
+    <td align="center">Trigger</td>
+    <td align="center">Hold Breath</td>
+    <td align="center">Trigger</td>
+  </tr>  
+</table>
+
+<br/><br/>
+
+## House of The Dead II
+### Usage :
+
+1. Install the game, and run the config application (`Config.exe`) and set both players controls to Keyboard. Keys seem to be hardcoded :  
+P1 Start = ENTER    
+P1 Trigger = R.SHIFT  
+P1 Reload = R.CTRL  
+P2 Start = TAB 
+P2 Trigger = L.SHIFT  
+P2 Reload = L.CTRL
+
+2. Run the game
+
+3. Run DemulShooter for this game:  
+`DemulShooter.exe -target=windows -rom=hod2pc`
+
+### Controls :
+
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>House Of The Dead II Controls</b>
+  </tr>  
+  <tr>
+    <td><b>Mouse Buttons</b></td>
+    <td align="center"><b>Left</b></td>
+    <td align="center"><b>Middle</b></td>
+    <td align="center"><b>Right</b></td>
+  </tr>  
+<tr>
+     <td><b>Action</b></td>
+    <td align="center">Trigger</td>
+    <td align="center">Reload</td>
+    <td align="center">Reload</td>
+  </tr>  
+</table>
+
+<br/><br/>
