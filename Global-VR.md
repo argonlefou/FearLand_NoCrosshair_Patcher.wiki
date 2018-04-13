@@ -46,3 +46,64 @@ According to the VirtualBox image you got, you may have some pre-made scripts on
   </tr>  
 </table>
 <br/><br/>
+
+## Aliens : Extermination (dehasped release)
+This release (aliens dehasped.exe) can be run directly without the need of a VM (even on x64 Windows version)
+
+1. Copy the game to the C:\ root folder
+
+2. Run DemulShooter like this:  
+`DemulShooter.exe -target=globalvr -rom=aliens`
+
+3. Run aliens dehasped.exe to start the game
+
+### Controls:
+
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Aliens: Extermination Controls</b>
+  </tr>  
+  <tr>
+    <td><b>Mouse Buttons</b></td>
+    <td align="center"><b>Left</b></td>
+    <td align="center"><b>Middle</b></td>
+    <td align="center"><b>Right</b></td>
+  </tr>  
+<tr>
+     <td><b>Action</b></td>
+    <td align="center">Shoot</td>
+    <td align="center">Grenade</td>
+    <td align="center">/</td>
+  </tr>  
+</table>
+<br/><br/>
+
+## Fright Fear Land
+This is the same game than Taito Type X → Haunted Museum 2  
+[See that game's wiki page](./TTX#haunted-museum-2) for detailed informations.
+
+DemulShooter commands for this game :  
+`DemulShooter.exe -target=globalvr -rom=fearland`  
+or  
+`DemulShooter.exe -target=globalvr -rom=fearland -hardffl`  
+
+### Controls:
+
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Aliens: Extermination Controls</b>
+  </tr>  
+  <tr>
+    <td><b>Mouse Buttons</b></td>
+    <td align="center"><b>Left</b></td>
+    <td align="center"><b>Middle</b></td>
+    <td align="center"><b>Right</b></td>
+  </tr>  
+<tr>
+     <td><b>Action</b></td>
+    <td align="center">Trigger</td>
+    <td align="center">Change Weapon</td>
+    <td align="center">/</td>
+  </tr>  
+</table>
+<br/><br/>
