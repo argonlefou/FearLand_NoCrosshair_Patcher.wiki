@@ -108,8 +108,7 @@ DemulShooter is a command line based executable :
     
 ### Supported [options] :
 
-`-noresize` --> Fix demul bug (exiting fullscreen when shooting upper left corner).  
-Note : this will block all mouse inputs to Demul GUI (menus, etc...)  
+`-noresize` --> Fix demul bug (exiting fullscreen when shooting upper left corner). This will block all mouse inputs to Demul GUI (menus, etc...)  
 `-widescreen` --> Demul widescreen hack, works for some games.  
 `-noautoreload` --> Disable ingame auto-reload when last bullet is fired in hod3pc  
 `-nocrosshair` --> Hide in-game crosshair (for the game “Reload” only)  
