@@ -18,7 +18,7 @@ And for Player2 device:
 If an Aimtrak device is set for Player2, DemulShooter will tell you that a correctly modified file was copied with the correct Aimtrak ID.  
 If you have another kind of device or if DemulShooter could not identify your Aimtrak, you will have to manually modify the WiimoteNew.ini file (see later below, Step 5)
 
-2. Use DemulShooter GUI (see Section III) to make it copy Wiimote config file to Dolphin config folder
+2. Use DemulShooter GUI (see [Configuration wiki page](./Configuration) to make it copy Wiimote config file to Dolphin config folder
 
 3. Now execute Dolphin
    * In the "Graphics" menu, check "Render To Main Window". Without this step, some strange bugs sometimes appear.
