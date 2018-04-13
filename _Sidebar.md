@@ -11,4 +11,4 @@
   * [Haunted Museum](./TTX#haunted-museum)
   * [Haunted Museum 2](./TTX#haunted-museum-2)
   * [Music Gun Gun ! 2](./TTX#music-gun-gun-2)
-  * [Silent Hill: The Arcade](./TTX#elevator-action-death-parade)
+  * [Silent Hill: The Arcade](./TTX#silent-hill--the-arcade)
