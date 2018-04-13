@@ -25,3 +25,24 @@ According to the VirtualBox image you got, you may have some pre-made scripts on
 
 * All actions must be done in the VM, not with the DemulShooter on your hosting system
 * Please use google for any help regarding VirtualBox configuration and USB bridging
+
+### Controls:
+
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Aliens: Extermination Controls</b>
+  </tr>  
+  <tr>
+    <td><b>Mouse Buttons</b></td>
+    <td align="center"><b>Left</b></td>
+    <td align="center"><b>Middle</b></td>
+    <td align="center"><b>Right</b></td>
+  </tr>  
+<tr>
+     <td><b>Action</b></td>
+    <td align="center">Shoot</td>
+    <td align="center">Grenade</td>
+    <td align="center">/</td>
+  </tr>  
+</table>
+<br/><br/>
