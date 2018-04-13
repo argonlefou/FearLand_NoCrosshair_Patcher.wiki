@@ -14,7 +14,7 @@ And for Player2 device:
 
 ## Usage
 
-1. Download Dolphin, install, execute it a first time (to make it create it's config folder) then close it (usually "MyDocuments\Dolphin Emulator\Config\WiimoteNew.ini"). This is a generic Wiimote config file working with most games. You'll be able to modify it later if needed.   
+1. Download Dolphin, install, execute it a first time (to make it create it's config folder) then close it (usually `MyDocuments\Dolphin Emulator\Config\WiimoteNew.ini`). This is a generic Wiimote config file working with most games. You'll be able to modify it later if needed.   
 If an Aimtrak device is set for Player2, DemulShooter will tell you that a correctly modified file was copied with the correct Aimtrak ID.  
 If you have another kind of device or if DemulShooter could not identify your Aimtrak, you will have to manually modify the WiimoteNew.ini file (see later below, Step 5)
 
