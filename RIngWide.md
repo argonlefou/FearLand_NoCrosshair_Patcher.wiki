@@ -30,10 +30,13 @@ Enjoy !
 While this issue remains, you can run DemulShooter like this :  
 `DemulShooter.exe -target=ringwide -rom=lgi -parrotloader`  
 This will block ALL inputs from ParrotLoader, and you will have access to these buttons on the keyboard (hardcoded on DemulShooter):  
-[1] -> P1 Start  
-[2] -> P2 Start  
-[8] -> Service  
-[9] -> Test  
+
+|Keyboard Key(s)|Action     |
+|---------------|-----------| 
+|1              | Start P1  |
+|2              | Start P2  |
+|8              | Service   |
+|9              | Test      |
 
 * Operation G.H.O.S.T is running without Teknoparrot. Just open the `gs2.ini` file and change the following lines to :  
 `EnableJvs=0`  
@@ -41,8 +44,11 @@ This will block ALL inputs from ParrotLoader, and you will have access to these 
 `EnableLedBoard=0`  
 `EnableInputDevices=1`  
 You can then run the game (`gs2.exe`) as a standalone or with GameLoaderAllRH to get it fullscreen.  
-Operation G.H.O.S.T original keys control are :
-CTRL+F1    -> Coin
-ENTER      -> Start P1
-NumPad [+] -> Start P2
-Y          -> Service
+Operation G.H.O.S.T original keys control are :  
+
+|Keyboard Key(s)|Action     |
+|---------------|-----------| 
+|CTRL+F1        | Coin      |
+|ENTER          | Start P1  |
+|NumPad [+]     | Start P2  |
+|Y              | Service   |
