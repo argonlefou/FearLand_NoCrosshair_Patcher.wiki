@@ -31,7 +31,7 @@ to:
 ## Controls
 <table>
   <tr>
-    <td colspan="4" align="center"><b>Model Controls</b>
+    <td colspan="4" align="center"><b>Model2 Controls</b>
   </tr>  
   <tr>
     <td align="center"><b>ROM</b></td>
