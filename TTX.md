@@ -76,21 +76,21 @@ off-screen trigger, making the change of weapon impossible...
 ### Controls
 <table>
   <tr>
-    <td colspan="7" align="center">Gundam: S.O.Z Controls</td>
+    <td colspan="7" align="center"><b>Gundam: S.O.Z Controls</b></td>
   </tr>
   <tr>
     <td></td>
-    <td colspan="3" align="center">OUT OF SCREEN</td>
-    <td colspan="3" align="center">ON SCREEN</td>
+    <td colspan="3" align="center"><b>OUT OF SCREEN</b></td>
+    <td colspan="3" align="center"><b>ON SCREEN</b></td>
   </tr>
   <tr>
-    <td><b>Mouse Button</b></td>
-    <td align="center">LEFT</td>
-    <td align="center">MIDDLE</td>
-    <td align="center">RIGHT</td>
-    <td align="center">LEFT</td>
-    <td align="center">MIDDLE</td>
-    <td align="center">RIGHT</td>
+    <td><b>Mouse Button</td>
+    <td align="center"><b>Left</b></td>
+    <td align="center"><b>Middle</b></td>
+    <td align="center"><b>Right</b></td>
+    <td align="center"><b>Left</b></td>
+    <td align="center"><b>Middle</b></td>
+    <td align="center"><b>Right</b></td>
   </tr> 
   <tr>
     <td><b>Action</b></td>
