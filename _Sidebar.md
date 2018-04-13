@@ -6,4 +6,4 @@
 * [Demul](./Demul)
 * [Model2](./Model2)
 * [Taito Type X](./TTX)  
- *[Elevator Action: Death Parade](./TTX#EAPD)
+  *[Elevator Action: Death Parade](./TTX#EAPD)
