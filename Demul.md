@@ -3,7 +3,7 @@ Latest version of Demul (07a) using DX11 is the best to use if you can !
 The latest supported build of the emulator is Demul 0.7a 111117  
 You don't have to change anything about your controls in PadDemul pluggin settings.  
 
-### Usage
+### Usage :
 
 1. Run DemulShooter for a Demul emulator/game
 
@@ -13,7 +13,7 @@ You don't have to change anything about your controls in PadDemul pluggin settin
      
 **!! Beware : closing Demul with ALT + F4 or killing the process will prevent it to save calibration data to NVRAM !!**
 
-### Controls
+### Controls :
 
 <table>
   <tr>
@@ -135,7 +135,7 @@ You don't have to change anything about your controls in PadDemul pluggin settin
   </tr>  
 </table>
 
-### Misc. Notes
+### Misc. Notes :
 
 * Atomiswave railshooter games are not supported by Demul untill 0.7a
 * Atomiswave railshooter games calibration is basic and causes offset between cursor position/shoot position in 16/9 format
