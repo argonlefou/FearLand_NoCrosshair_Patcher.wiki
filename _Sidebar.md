@@ -5,7 +5,7 @@
 * [Usage](./Usage)
 * [Demul](./Demul)
 * [Model2](./Model2)
-* [Taito Type X](./TTX)
+* [Taito Type X](./Taito-Type-X)
   * [Elevator Action: Death Parade](./Taito-Type-X#elevator-action-death-parade)
   * [Gundam: Spirit Of Zeon](./Taito-Type-X#gundam--spirit-of-zeon)
   * [Haunted Museum](./Taito-Type-X#haunted-museum)
