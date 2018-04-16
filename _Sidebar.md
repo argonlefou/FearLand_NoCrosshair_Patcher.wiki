@@ -19,3 +19,4 @@
 * [RingWide](./RingWide)
 * [Dolphin](./Dolphin)
 * [Windows Games](./Windows-games)
+* [Known bugs](./Known-bugs)
