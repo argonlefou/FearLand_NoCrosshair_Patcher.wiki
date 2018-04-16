@@ -24,7 +24,7 @@ Save settings and exit when you’re done
 
 Enjoy !
 
-## Controls
+### Controls :
 <table>
   <tr>
     <td colspan="4" align="center"><b>RingWide Controls</b>
@@ -61,7 +61,7 @@ Enjoy !
   </tr>  
 </table>
 
-## Misc. Notes
+### Misc. Notes :
 
 * Loader version should not be important as I'm hooking directly to the game's executable, not the loader.
 
