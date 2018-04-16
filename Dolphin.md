@@ -12,7 +12,7 @@ And for Player2 device:
 * MiddleClick     =>     D (DInput/0/Keyboard Mouse)  
 * RightClick     =>     F (DInput/0/Keyboard Mouse)  
 
-## Usage
+### Usage :
 
 1. Download Dolphin, install, execute it a first time (to make it create it's config folder) then close it (usually `MyDocuments\Dolphin Emulator\Config\WiimoteNew.ini`). This is a generic Wiimote config file working with most games. You'll be able to modify it later if needed.   
 If an Aimtrak device is set for Player2, DemulShooter will tell you that a correctly modified file was copied with the correct Aimtrak ID.  
@@ -41,7 +41,7 @@ Example for DemulShooter : `DemulShooter.exe -target=dolphin5 -ddinumber=4`
 
 9. Launch a game (or use command line to run Dolphin with the game directly)
 
-## Misc. Notes
+### Misc. Notes :
 
 * To make it quick, to make Player2 work you need your exact DeviceName in the `WiimoteNew.ini` config file AND the exact position number of this Device in Dolphin's device list for DemulShooter
 
