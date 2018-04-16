@@ -7,6 +7,8 @@ http://www.emuline.org/topic/778-aliens-extermination-working
 The game itself  might work on a 32bits Windows7 too but I can’t confirm myself.  
 What I can confirm though, is that the dongle emulation won’t work with 64bits Windows
 
+### Usage :
+
 1. Install the VM and set up the game.
 
 2. To make Aimtraks work inside the VM, you have to activate USB bridging from host to the VM.  
@@ -21,11 +23,6 @@ What I can confirm though, is that the dongle emulation won’t work with 64bits
 
 According to the VirtualBox image you got, you may have some pre-made scripts on the desktop to run the game directly
 
-### Misc. Notes:
-
-* All actions must be done in the VM, not with the DemulShooter on your hosting system
-* Please use google for any help regarding VirtualBox configuration and USB bridging
-
 ### Controls:
 
 <table>
@@ -45,10 +42,18 @@ According to the VirtualBox image you got, you may have some pre-made scripts on
     <td align="center">/</td>
   </tr>  
 </table>
+
+### Misc. Notes:
+
+* All actions must be done in the VM, not with the DemulShooter on your hosting system
+* Please use google for any help regarding VirtualBox configuration and USB bridging
+
 <br/><br/>
 
 ## Aliens : Extermination (dehasped release)
 This release (`aliens dehasped.exe`) can be run directly without the need of a VM (even on x64 Windows version)
+
+### Usage :
 
 1. Copy the game to the C:\ root folder
 
@@ -57,10 +62,6 @@ This release (`aliens dehasped.exe`) can be run directly without the need of a V
 
 3. Run `aliens dehasped.exe` to start the game
 
-### Misc.Notes:
-
-* The exe name is important, it **HAS TO BE** `aliens dehasped.exe` for DemulShooter to be able to find the process and hook it.
-
 ### Controls:
 
 <table>
@@ -80,6 +81,11 @@ This release (`aliens dehasped.exe`) can be run directly without the need of a V
     <td align="center">/</td>
   </tr>  
 </table>
+
+### Misc.Notes:
+
+* The exe name is important, it **HAS TO BE** `aliens dehasped.exe` for DemulShooter to be able to find the process and hook it.
+
 <br/><br/>
 
 ## Fright Fear Land
