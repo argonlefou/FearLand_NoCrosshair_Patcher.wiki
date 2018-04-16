@@ -275,10 +275,10 @@ _* Used to send "left" or "right" keyboard keys to choose  path in levels.  _
 
 * To run directly the game and  bypass the launcher screen, you have to set a register value before running the main `hod3pc.exe`. It can be done with an Autohotkey script for example : 
 
-    ----- AHK script -----
+>    ----- AHK script -----  
 > RegWrite, REG_DWORD, HKEY_LOCAL_MACHINE, SOFTWARE\Wow6432Node\SEGA\hod3\Settings, Played, 1  
 > Run, C:\Program Files (x86)\SEGA\THE HOUSE OF THE DEAD3_EU\exe\hod3pc.exe
-    ----------------------
+>    ----------------------  
 
 * I made a No-Crosshair patch, it is available here : http://forum.arcadecontrols.com/index.php?topic=149714.0  
 Just overwrite the `SPR.AFS` original file which is located on the "fs" folder inside game install folder (for me it's `C:\Program Files (x86)\SEGA\THE HOUSE OF THE DEAD3_EU\fs\SPR.AFS`)
