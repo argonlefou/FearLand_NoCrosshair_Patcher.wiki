@@ -3,6 +3,8 @@ I decided to support on my side the latest build available, which is 1.1a.
 There are 2 .exe available for it: one for single cpu and the other for multi cpu computers. Both are supported as long as you set the correct option in DemulShooter command line parameter.  
 You don't have to change anything about your controls in Model2 settings.  
 
+### Usage :
+
 1. Download and unzip latest version ([http://nebula.emulatronia.com/downloadgw.php?get=m2emulator.zip](http://nebula.emulatronia.com/downloadgw.php?get=m2emulator.zip))
 
 2. Edit the file `EMULATOR.INI` to change :  
@@ -23,12 +25,8 @@ to:
 
 7. The first time you run a game, go to SERVICE/TEST menu and perform guns calibration.
 
-## Misc. Notes
+### Controls :
 
-* Everygame is based on LeftCLick = Fire, RightClick = Reload. Except for Behind Enemy Lines for which secondary click is a grenade : I made it launch by a MiddleClick, so that it can be used aiming at a target on-screen (as right-click usually is firing out of screen borders)
-* If guns are not recognized and/or stay in a corner of the screen without moving, try to edit model2's `EMULATOR.INI` file to change `RawDevP1` and `RawDevP1` parameters to some random numbers not beeing 0 or 1
-
-## Controls
 <table>
   <tr>
     <td colspan="4" align="center"><b>Model2 Controls</b>
@@ -76,3 +74,8 @@ to:
     <td align="center">Reload</td>
   </tr>  
 </table>
+
+### Misc. Notes :
+
+* Everygame is based on LeftCLick = Fire, RightClick = Reload. Except for Behind Enemy Lines for which secondary click is a grenade : I made it launch by a MiddleClick, so that it can be used aiming at a target on-screen (as right-click usually is firing out of screen borders)
+* If guns are not recognized and/or stay in a corner of the screen without moving, try to edit model2's `EMULATOR.INI` file to change `RawDevP1` and `RawDevP1` parameters to some random numbers not beeing 0 or 1
