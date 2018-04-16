@@ -1,7 +1,9 @@
 ## Elevator Action Death Parade
 This game is meant to run on a dual screen setup, with both of them set as 1280x720 portrait mode.
 
-So for obvious reasons, DemulShooter will only support the windowed-single-display mode you can obtain by using the Jconfig utility in the package :
+So for obvious reasons, DemulShooter will only support the windowed-single-display mode you can obtain by using the Jconfig utility in the package.
+
+### Usage :
 
 1. Unpack the game and run the JconfigEA.exe
 
@@ -22,13 +24,6 @@ This is my preference but it’s optionnal...
     
 7. Play the game, no need for calibration
 
-### Misc. Notes:
-
-* For now there’s no fullscreen hack or anything like that. Just play it like a beta release.
-* Screen is black during cinematics: that’s normal ! On the arcade machine, elevator doors are closed and cinematics are playing in another monitor which is not shown here on the single-windowed-mode
-* You can map keyboard keys in Jconfig then use AHK to bind your devices/buttons afterward, or if it’s beeing recognized by Jconfig as a gamepad, you can directly bind your gamepad’s button.  
-You can set  TRIGGER, OFFSCREEN and GUN BUTTON but they will no longer work with DemulShooter.
-
 ### Controls:
 
 <table>
@@ -48,11 +43,21 @@ You can set  TRIGGER, OFFSCREEN and GUN BUTTON but they will no longer work with
     <td align="center">Reload</td>
   </tr>  
 </table>
+
+### Misc. Notes:
+
+* For now there’s no fullscreen hack or anything like that. Just play it like a beta release.
+* Screen is black during cinematics: that’s normal ! On the arcade machine, elevator doors are closed and cinematics are playing in another monitor which is not shown here on the single-windowed-mode
+* You can map keyboard keys in Jconfig then use AHK to bind your devices/buttons afterward, or if it’s beeing recognized by Jconfig as a gamepad, you can directly bind your gamepad’s button.  
+You can set  TRIGGER, OFFSCREEN and GUN BUTTON but they will no longer work with DemulShooter.
+
 <br/><br/>
 
 ## Gundam : Spirit of Zeon
 All information regarding the correct installation of the game will be found here : 
 http://www.emuline.org/topic/818-gundam-zion-taito-typex-released/
+
+### Usage :
 
 1. Install the game and make sure it's working correctly.  
 If you want to play with the Dual Screen modified exe, you need to use the Game Loader All RH launcher.
@@ -66,13 +71,6 @@ Overwise, if you want to use a pedal system to hide (like Time Crisis series), r
 `DemulShooter.exe -target=ttx -rom=gsoz2p`  
 
 4. Play the game, no need for calibration
-
-### Misc. Notes:
-
-* If you run the original exe you'll see that I remapped mouse buttons controls. This is on purpose :  
-right-click was originally used to switch to bazooka but on most configuration, right-click on Aimtrak is set to
-off-screen trigger, making the change of weapon impossible...
-* I couldn't make the "axe hit" work (simultaneous buttons push in Arcade) with DemulShooter
 
 ### Controls:
 <table>
@@ -103,9 +101,19 @@ off-screen trigger, making the change of weapon impossible...
     <td align="center">Launch Mine</td>
   </tr>  
 </table>
+
+### Misc. Notes:
+
+* If you run the original exe you'll see that I remapped mouse buttons controls. This is on purpose :  
+right-click was originally used to switch to bazooka but on most configuration, right-click on Aimtrak is set to
+off-screen trigger, making the change of weapon impossible...
+* I couldn't make the "axe hit" work (simultaneous buttons push in Arcade) with DemulShooter
+
 <br/><br/>
 
 ## Haunted Museum
+
+### Usage :
 
 1. Run DemulShooter for this game:  
 `DemulShooter.exe -target=ttx -rom=hmuseum`
@@ -131,11 +139,14 @@ off-screen trigger, making the change of weapon impossible...
     <td align="center">/</td>
   </tr>  
 </table>
+
 <br/><br/>
 
 ## Haunted Museum 2
 There are 2 available dumps of this game, one was a Taito game and the other (Fright Fear Land) was a Global VR game.  
 You can find on the DemulShooter’s thread (http://forum.arcadecontrols.com/index.php/topic,149714.0.html) a link to a patching  utility for FFL/HauntedMuseum 2...use it to open the `game.exe` file and know which version you have.
+
+### Usage :
 
 1. Run DemulShooter for this game :  
 `DemulShooter.exe -target=ttx -rom=hmuseum2`
@@ -165,9 +176,13 @@ With the -hardffl option, you'll play by default with the rifle pistol and press
     <td align="center">/</td>
   </tr>  
 </table>
+
 <br/><br/>
 
 ## Music Gun Gun! 2
+
+### Usage :
+
 1. Get the game, run the JConfigMG2.exe  
 You can uncheck mouse support, and if you want you can set Start, Service, Enter etc...keys to keyboard or Aimtrak Joy buttons directly
 
@@ -176,10 +191,6 @@ You can uncheck mouse support, and if you want you can set Start, Service, Enter
 
 3. Just run `game.exe` and play, no need for calibration.  
 If the game is asking for calibration on 1st start, just press ENTER button to skip
-
-### Misc. Notes:
-
-* Code and cheats : http://groovecoaster.wikia.com/wiki/Music_GunGun_2
 
 ### Controls:
 
@@ -200,6 +211,11 @@ If the game is asking for calibration on 1st start, just press ENTER button to s
     <td align="center">Out of screen shot</td>
   </tr>  
 </table>
+
+### Misc. Notes:
+
+* Code and cheats : http://groovecoaster.wikia.com/wiki/Music_GunGun_2
+
 <br/><br/>
 
 ## Silent Hill : The Arcade
@@ -207,6 +223,8 @@ Please use this link to download and install it :
 http://assemblergames.com/l/threads/pc-silent-hill-the-arcade-playable-on-windows-tutorial.50161/
 
 There are 2 .exe available too : `KSHA.exe` and `KSHA_no_cursor.exe`, but only `KSHA_no_cursor.exe` is compatible with DemulShooter.
+
+### Usage :
 
 1. Donwload and install (might be the hardest part !)
 
@@ -221,13 +239,6 @@ There are 2 .exe available too : `KSHA.exe` and `KSHA_no_cursor.exe`, but only `
  uncheck "enable hotkeys" : it uses right click to pause the game so each time you'll reload manually it will stop the game.
 
 5. Just play the game WITHOUT doing any calibration, aim is completely off in **SERVICE** menu but will work as expected in game.
-
-### Misc. Notes:
-
-* Left-click will send Trigger keys to the game, right-click will reload  
-* Aim is totally off in the **SERVICE** menu for gun calibration, don't use it !  
-* Some versions of `Game Loader All RH.exe` are not executing the good Silent Hill exe  
-* `Game Loader All RH.exe` adds his  own crosshair cursor, to make it disappear and play as in Arcade, just create a totally transparent cursor and overwrite the `CrossHair.cur` file in the sv subdirectory
 
 ### Controls:
 
@@ -248,3 +259,10 @@ There are 2 .exe available too : `KSHA.exe` and `KSHA_no_cursor.exe`, but only `
     <td align="center">Reload</td>
   </tr>  
 </table>
+
+### Misc. Notes:
+
+* Left-click will send Trigger keys to the game, right-click will reload  
+* Aim is totally off in the **SERVICE** menu for gun calibration, don't use it !  
+* Some versions of `Game Loader All RH.exe` are not executing the good Silent Hill exe  
+* `Game Loader All RH.exe` adds his  own crosshair cursor, to make it disappear and play as in Arcade, just create a totally transparent cursor and overwrite the `CrossHair.cur` file in the sv subdirectory
